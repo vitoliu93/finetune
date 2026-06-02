@@ -1,0 +1,38 @@
+[
+  {
+    "scenario": "Resume & Recruitment",
+    "description": "Extract candidate info from messy document names.",
+    "pattern": "{CandidateName}-{Phone}-{School}-{Degree}-{DocumentType}",
+    "example": "JohnDoe-13812345678-Stanford-Master-Resume.pdf"
+  },
+  {
+    "scenario": "Legal & Corporate Contracts",
+    "description": "Identify project parties and contract nature.",
+    "pattern": "{ProjectName}-{ContractType}-{PartyA}-{PartyB}-{Date}",
+    "example": "AI-Infrastructure-Service-Agreement-Microsoft-NVIDIA-2025-01.docx"
+  },
+  {
+    "scenario": "Financial Invoices & Receipts",
+    "description": "Parse digital invoices for tax and accounting.",
+    "pattern": "{Platform}_{Amount}_{Currency}_{Date}",
+    "example": "Didi_Invoice_156.50_CNY_2024-12-25.pdf"
+  },
+  {
+    "scenario": "Academic & Scientific Research",
+    "description": "Standardize paper titles from PDF metadata/content.",
+    "pattern": "{PublicationYear}-{Journal}-{Author}-{ShortTitle}",
+    "example": "2024-Nature-Hinton-Forward-Forward-Algorithm.pdf"
+  },
+  {
+    "scenario": "Medical Records & Reports",
+    "description": "Organize healthcare documents for easy searching.",
+    "pattern": "{PatientID}-{Department}-{ReportType}-{InspectionDate}",
+    "example": "P9928-Radiology-CT-Scan-Report-20240815.pdf"
+  },
+  {
+    "scenario": "Video Production & Assets",
+    "description": "Label B-roll and raw footage for editors.",
+    "pattern": "{Project}-{Scene}-{Shot}-{Resolution}-{FrameRate}",
+    "example": "Documentary-AmazonRainforest-Shot02-4K-60fps.mp4"
+  }
+]
